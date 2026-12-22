@@ -59,12 +59,12 @@ install::cluster::service_catalog_latest() {
     make service-catalog-image
 
     shout "- Loading Service Catalog image into cluster..."
-    kind::load_image registry.drycc.cc/drycc-addons/service-catalog:canary
+    kind::load_image registry.mxcdp.com/drycc-addons/service-catalog:canary
 
     shout "- Installing Service Catalog via helm chart from sources..."
     helm install ${SC_CHART_NAME} charts/catalog \
         --set imagePullPolicy=IfNotPresent \
-        --set image=registry.drycc.cc/drycc-addons/service-catalog:canary \
+        --set image=registry.mxcdp.com/drycc-addons/service-catalog:canary \
         --namespace=${SC_NAMESPACE} \
         --create-namespace \
         --wait
@@ -78,14 +78,14 @@ test::prepare_data() {
     popd
 
     shout "- Load User Broker image into cluster..."
-    kind::load_image registry.drycc.cc/drycc-addons/user-broker:canary
+    kind::load_image registry.mxcdp.com/drycc-addons/user-broker:canary
 }
 
 test::execute() {
     shout "- Executing e2e test..."
     pushd "${REPO_ROOT_DIR}/test/e2e/"
     unset GOPATH
-    env SERVICECATALOGCONFIG="${KUBECONFIG}" PATH="${PATH}:/usr/local/go/bin" go test -v ./... -broker-image="registry.drycc.cc/drycc-addons/user-broker:canary"
+    env SERVICECATALOGCONFIG="${KUBECONFIG}" PATH="${PATH}:/usr/local/go/bin" go test -v ./... -broker-image="registry.mxcdp.com/drycc-addons/user-broker:canary"
     popd
 }
 

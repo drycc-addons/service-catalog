@@ -71,8 +71,8 @@ v3.4.0 or newer for that. See the steps below to install.
 
 Service catalog uses OCI to store charts. Here are two OCI addresses, which store testing and stable versions respectively.
 
-* `helm install catalog oci://registry.drycc.cc/drycc-addons/charts/catalog`
-* `helm install catalog oci://registry.drycc.cc/drycc-addons/charts-testing/catalog`
+* `helm install catalog oci://registry.mxcdp.com/drycc-addons/charts/catalog`
+* `helm install catalog oci://registry.mxcdp.com/drycc-addons/charts-testing/catalog`
 
 ## RBAC
 

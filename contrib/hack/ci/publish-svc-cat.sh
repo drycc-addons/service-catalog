@@ -25,7 +25,7 @@ readonly REPO_ROOT_DIR=${CURRENT_DIR}/../../../
 
 source "${CURRENT_DIR}/lib/utilities.sh" || { echo 'Cannot load CI utilities.'; exit 1; }
 
-export REGISTRY=${REGISTRY:-registry.drycc.cc/drycc-addons/}
+export REGISTRY=${REGISTRY:-registry.mxcdp.com/drycc-addons/}
 
 echo "${CONTAINER_PASSWORD}" | podman login "${DRYCC_REGISTRY}" --username "${CONTAINER_USERNAME}" --password-stdin
 

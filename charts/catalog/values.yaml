@@ -2,7 +2,7 @@
 imageOrg: "drycc-addons"
 imagePullPolicy: "Always"
 imageTag: "canary"
-imageRegistry: "registry.drycc.cc"
+imageRegistry: "registry.mxcdp.com"
 # service-catalog image to use
 # image: service-catalog:canary
 # imagePullSecrets pre-existing secrets to use to pull images from a private registry

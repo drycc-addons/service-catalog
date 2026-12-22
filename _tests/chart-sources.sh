@@ -49,9 +49,9 @@ grep -q 'imageTag: "canary"' "$ROOT/charts/catalog/values.yaml" \
 # User-facing install examples name the same drycc-addons project the pipeline
 # publishes to; the ownerless legacy project must not remain in the docs.
 for document in "$ROOT/README.md" "$ROOT/docs/install.md"; do
-  grep -qF 'oci://registry.drycc.cc/drycc-addons/charts/catalog' "$document" \
+  grep -qF 'oci://registry.mxcdp.com/drycc-addons/charts/catalog' "$document" \
     || fail "stable chart example missing in ${document#$ROOT/}"
-  grep -qF 'oci://registry.drycc.cc/drycc-addons/charts-testing/catalog' "$document" \
+  grep -qF 'oci://registry.mxcdp.com/drycc-addons/charts-testing/catalog' "$document" \
     || fail "testing chart example missing in ${document#$ROOT/}"
   ! grep -qE 'oci://registry\.drycc\.cc/charts(-testing)?/catalog' "$document" \
     || fail "legacy chart example remains in ${document#$ROOT/}"
