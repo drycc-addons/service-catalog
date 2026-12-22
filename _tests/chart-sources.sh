@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# The catalog chart must be published into the drycc-addons Harbor project.
+#
+# Runs with host bash only: no cluster, no network, no registry login. The
+# assertions read the tracked Woodpecker chart pipeline and the chart itself,
+# and fail when publication targets the ownerless legacy `charts`/
+# `charts-testing` project.
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+PIPELINE="$ROOT/.woodpecker/chart.yaml"
+CHART="$ROOT/charts/catalog/Chart.yaml"
+
+EXPECTED_REPO='oci://$DRYCC_REGISTRY/$CI_REPO_OWNER/$([ -z $CI_COMMIT_TAG ] && echo charts-testing || echo charts)'
+
+fail() {
+  printf 'FAIL: %s\n' "$1" >&2
+  exit 1
+}
+
+# Publication is scoped to the repository owner (drycc-addons), matching the
+# other component pipelines.
+grep -qF "helm push catalog-\$CHART_VERSION.tgz ${EXPECTED_REPO}" "$PIPELINE" \
+  || fail "chart publication is not scoped to the repository owner"
+
+# The packaged chart keeps its own name so consumers resolve it as
+# <project>/catalog, and the pipeline resolves dependencies before packaging.
+grep -q '^name: catalog$' "$CHART" \
+  || fail "the packaged chart must be named catalog"
+grep -q 'helm package -u charts/catalog' "$PIPELINE" \
+  || fail "the pipeline must resolve dependencies before packaging"
+grep -q 'imageTag: "canary"' "$ROOT/charts/catalog/values.yaml" \
+  || fail "the tracked values keep the canary tag substituted at publish time"
+
+printf 'chart source assertions passed\n'
