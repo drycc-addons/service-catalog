@@ -1,7 +1,7 @@
 # Test Service Broker
 
 Test Service Broker is an example
-[Open Service Broker](https://www.openservicebrokerapi.org/)
+[Open Service Broker](https://github.com/cloudfoundry/servicebroker)
 for manually testing & demonstrating the Kubernetes
 Service Catalog.
 

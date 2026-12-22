@@ -1,7 +1,7 @@
 # User Provided Service Broker
 
 User Provided Service Broker is an example
-[Open Service Broker](https://www.openservicebrokerapi.org/)
+[Open Service Broker](https://github.com/cloudfoundry/servicebroker)
 for use demonstrating the Kubernetes
 Service Catalog.
 

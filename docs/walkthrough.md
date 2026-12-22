@@ -15,7 +15,7 @@ so that you may follow this walkthrough using svcat or using only kubectl.
 # Step 1 - Installing the drycc and helmbroker
 
 Since the Service Catalog provides a Kubernetes-native interface to an
-[Open Service Broker API](https://www.openservicebrokerapi.org/) compatible broker
+[Open Service Broker API](https://github.com/cloudfoundry/servicebroker) compatible broker
 server, we'll need to install one in order to proceed with a demo.
 
 We plan on using the helmbroker for demo purposes. The codebase for that broker is

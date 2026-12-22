@@ -20,7 +20,7 @@ package brokerapi
 // retrieval, service instance management, and service binding management.
 //
 // The broker client defines functions for the catalog, instance and binding APIs for the
-// Open Service Broker API (https://www.openservicebrokerapi.org/, based on the Cloud Foundry
+// Open Service Broker API (https://github.com/cloudfoundry/servicebroker, based on the Cloud Foundry
 // Service Broker API: https://docs.cloudfoundry.org/services/api.html).
 //
 // Each function accepts and returns parameters that are unique to this package. For example,
