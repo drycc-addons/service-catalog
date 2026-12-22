@@ -25,8 +25,8 @@ Now our main goal is to upgrade some outdated APIs, including charts and source 
 If you are also using service-catalog, you can help us together.
 
 * Github: https://github.com/drycc-addons/service-catalog
-* Stable Charts: oci://registry.drycc.cc/charts/catalog
-* Testing Charts: oci://registry.drycc.cc/charts-testing/catalog
+* Stable Charts: oci://registry.drycc.cc/drycc-addons/charts/catalog
+* Testing Charts: oci://registry.drycc.cc/drycc-addons/charts-testing/catalog
 * Helmbroker: https://github.com/drycc-addons/helmbroker
 
 ### Documentation
