@@ -5,7 +5,7 @@
 [![codecov](https://codecov.io/gh/drycc-addons/service-catalog/branch/main/graph/badge.svg)](https://codecov.io/gh/drycc-addons/service-catalog)
 
 <p align="center">
-    <a href="https://service-catalog.drycc.cc">
+    <a href="https://github.com/drycc-addons/service-catalog">
         <img src="/docsite/images/homepage-logo.png">
     </a>
 </p>
@@ -34,7 +34,7 @@ If you are also using service-catalog, you can help us together.
 Our goal is to have extensive use-case and functional documentation.
 
 See the [Service Catalog documentation](https://kubernetes.io/docs/concepts/service-catalog/)
-on the main Kubernetes site, and [service-catalog.drycc.cc](https://service-catalog.drycc.cc/docs).
+on the main Kubernetes site, and the [project documentation](https://github.com/drycc-addons/service-catalog/tree/main/docs).
 
 For details on broker servers that are compatible with this software, see the
 Open Service Broker API project's [Getting Started guide](https://github.com/openservicebrokerapi/servicebroker/blob/master/gettingStarted.md).

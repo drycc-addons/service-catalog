@@ -293,7 +293,7 @@ second poll" within the integration test
 TestPollServiceInstanceLastOperationSuccess.
 
 ### Golden Files
-The svcat tests rely on "[golden files](https://povilasv.me/go-advanced-testing-tips-tricks/)",
+The svcat tests rely on "golden files",
 a pattern used in the Go standard library, for testing command output. The expected
 output is stored in a file in the testdata directory, `cmd/svcat/testdata`, and
 and then the test's output is compared against the "golden output" stored
@@ -345,8 +345,8 @@ feature foo to `true`. And lastly update the appropriate information in the
 
 ## Documentation
 
-Our documentation site is located at [service-catalog.drycc.cc](https://service-catalog.drycc.cc). The content files are located
-in the `docs/` directory, and the website framework in `docsite/`.
+The documentation content files are located in the [`docs/`](https://github.com/drycc-addons/service-catalog/tree/main/docs)
+directory, and the website framework in `docsite/`.
 
 To preview your changes, run `make docs-preview` and then open `http://localhost:4000` in
 your web browser. When you create a pull request, you can preview documentation changes by
