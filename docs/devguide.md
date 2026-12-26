@@ -349,8 +349,7 @@ The documentation content files are located in the [`docs/`](https://github.com/
 directory, and the website framework in `docsite/`.
 
 To preview your changes, run `make docs-preview` and then open `http://localhost:4000` in
-your web browser. When you create a pull request, you can preview documentation changes by
-clicking on the `deploy/netlify` build check in your PR.
+your web browser.
 
 ## Making a Contribution
 
@@ -369,8 +368,7 @@ Pull requests are expected to have a few things before asking people to review t
 and code formatting/linting problems.
 * Added new tests or updated existing tests to verify your changes. If this is a svcat related change,
 you may need to [update the golden files](#golden-files).
-* Any associated documentation changes. You can preview documentation changes by
-clicking on the `deploy/netlify` build check on your pull request.
+* Any associated documentation changes.
 
 After you create a PR, relevant CI tests need to complete successfully.
 If you are not a Kubernetes, contact the repository maintainers specified in the CODEOWNERS file to review 
