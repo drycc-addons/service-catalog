@@ -27,7 +27,7 @@ fail() {
   exit 1
 }
 
-! grep -RIn --include='*.md' 'https://service-catalog\.drycc\.cc' \
+! grep -RIn --include='*.md' 'https://service-catalog\.drycc\.dev' \
   "$ROOT/README.md" "$ROOT/docs" \
   || fail "documentation still links to the retired service-catalog host"
 
